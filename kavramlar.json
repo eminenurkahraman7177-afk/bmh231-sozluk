@@ -15,90 +15,105 @@
     {
       "id": "internet-ve-web",
       "kavram": "İnternet ve Web",
+      "hafta": 1,
       "tanim": "İnternet, dünyadaki ağları birbirine bağlayan kablo, uydu ve kurallar altyapısıdır. Web ise bu altyapının üzerinde çalışan, bağlantılarla birbirine tutturulmuş sayfa ve uygulamalar sistemidir.",
       "ornek": "Karayolu ağı ile o yolda giden otobüs hattı gibidir; yol altyapısı internet, o yolda işleyen hat ve durak düzeni Web'dir."
     },
     {
       "id": "statik-ve-dinamik-icerik",
       "kavram": "Statik ve Dinamik İçerik",
+      "hafta": 1,
       "tanim": "Statik içerik, sunucuda hazır duran bir dosyanın herkese aynı şekilde gönderilmesidir. Dinamik içerik ise her istek geldiğinde sunucudaki bir programın veriye veya kullanıcıya göre sayfayı sıfırdan üretmesidir.",
       "ornek": "Herkesin aynı anda okuduğu sabit bir duyuru afişi statik içeriktir; kullanıcıya göre değişen sepet sayfası veya kişiye özel ders programı dinamik içeriktir."
     },
     {
       "id": "ip-adresi-ve-port",
       "kavram": "IP Adresi ve Port",
+      "hafta": 2,
       "tanim": "IP adresi ağdaki bir cihazın adresidir, port numarası ise o cihazda çalışan belirli bir servisin kapısıdır.",
       "ornek": "Apartman numarası IP adresi, daire numarası porttur; aynı binadaki farklı kapılardan farklı işlere ulaşılır."
     },
     {
       "id": "dns",
       "kavram": "DNS",
+      "hafta": 2,
       "tanim": "İnsanların akılda tutmakta zorlandığı sayısal IP adresleri yerine alan adlarını kullanmamızı sağlayan, dünya geneline yayılmış dağıtık bir adres çeviri sistemidir.",
       "ornek": "Telefon rehberinde bir kişinin numarasını ezberlemek yerine ismini yazıp aramak gibi, sayısal IP yerine bozok.edu.tr yazarak ilgili sunucuya ulaşmaktır."
     },
     {
       "id": "http-ve-durumsuzluk",
       "kavram": "HTTP ve Durumsuzluk",
+      "hafta": 2,
       "tanim": "HTTP, tarayıcı ile sunucunun birbirine istek atıp yanıt aldığı kural setidir. Durumsuz olması, sunucunun her isteği sanki ilk kez geliyormuş gibi ele alması demektir.",
       "ornek": "Her seferinde kimliğinizi soran bir gişeye çerez (cookie) gibi bir fiş veya bileklik göstererek önceki oturumun hatırlanmasını sağlamaktır."
     },
     {
       "id": "https-ve-tls",
       "kavram": "HTTPS ve TLS",
+      "hafta": 2,
       "tanim": "İstemci ile sunucu arasındaki konuşmanın şifreli bir tünelden geçirilmesidir; böylece araya giren biri mesajı okuyamaz, değiştiremez ve sunucunun kimliği sertifikayla doğrulanır.",
       "ornek": "Şifreli haberleşme ve kimlik kartı kontrolü ile gönderilen mesajın yolda başkası tarafından okunmasını veya kurcalanmasını engellemektir."
     },
     {
-      "id": "dom",
-      "kavram": "DOM",
-      "tanim": "Tarayıcının HTML kodunu okuyup bellekte oluşturduğu canlı nesne ağacıdır; JavaScript bu ağaçta değişiklik yaptığında ekran güncellenir.",
-      "ornek": "Sayfadaki bir düğmeye tıklandığında JavaScript'in ilgili metin düğümünü bulup ekrandaki yazıyı anında değiştirmesidir."
-    },
-    {
       "id": "versiyon-kontrolu-ve-git",
       "kavram": "Versiyon Kontrolü ve Git",
+      "hafta": 4,
       "tanim": "Dosyalardaki her adımı kayıt altına alıp geriye dönmeyi ve ekipçe çakışmadan çalışmayı sağlayan sistemdir. Git bilgisayarınızda çalışan dağıtık araçtır, GitHub ise depoları internette barındıran platformdur.",
       "ornek": "odev_son.html, odev_GERCEK_son.html diye dosya çoğaltmak yerine ana tarif defterini (main) koruyup yeni denemeleri ayrı bir dalda test etmektir; aynı noktaya habersiz müdahale edildiğinde birleştirme çakışması oluşur."
     },
     {
       "id": "paket-yoneticisi-ve-package-json",
       "kavram": "Paket Yöneticisi ve package.json",
+      "hafta": 5,
       "tanim": "Başkalarının yazdığı hazır kod paketlerini indiren ve sürümlerini yöneten araçtır. package.json projenin hangi paketlere ihtiyaç duyduğunu ve hangi komutların çalıştırılacağını gösteren kimlik kartıdır.",
       "ornek": "Tarih farkı hesaplamak için sıfırdan kod yazmak yerine npm install dayjs komutuyla hazır paket kurmak; kilit mekanizmasını kendin dökmek yerine hazır kilit takmaya benzer."
     },
     {
       "id": "semantik-html-ve-erisilebilirlik",
       "kavram": "Semantik HTML ve Erişilebilirlik",
+      "hafta": 6,
       "tanim": "HTML etiketlerini görünüşüne göre değil taşıdığı anlama ve göreve göre seçmektir. Erişilebilirlik ise görme, işitme veya hareket kısıtı olanlar dahil herkesin sayfayı sorunsuz kullanabilmesidir.",
       "ornek": "Her yeri div yapmak yerine header, nav, main ve article kullanmak; kütüphanede kitapları etiketsiz kolilere doldurmak yerine konu etiketli raflara dizmeye benzer."
     },
     {
       "id": "kutu-modeli-ve-box-sizing",
       "kavram": "Kutu Modeli ve box-sizing",
+      "hafta": 6,
       "tanim": "Ekrandaki her öğe içerik (content), iç boşluk (padding), kenarlık (border) ve dış boşluktan (margin) oluşan bir kutudur. border-box kullanıldığında verilen genişlik değerine padding ve border da dahil edilir.",
       "ornek": "padding çerçeve ile fotoğraf arasındaki paspartu, margin iki tablonun duvardaki mesafesi, border-box ise çerçeve dahil toplam genişliğin sabit kalmasıdır."
     },
     {
       "id": "flexbox-ve-grid",
       "kavram": "Flexbox ve Grid",
+      "hafta": 6,
       "tanim": "Flexbox öğeleri tek bir doğrultuda (satır veya sütun) hizalamak ve dağıtmak için kullanılır. Grid ise hem satır hem sütundan oluşan iki boyutlu bir ızgara düzeni kurar.",
       "ornek": "Üst menü veya düğmeleri tek sırada hizalamak Flexbox; kart galerisi ya da sayfa iskeletini satır-sütun bölmek veya otopark alanını ızgara gibi planlamak Grid'dir."
     },
     {
+      "id": "dom",
+      "kavram": "DOM",
+      "hafta": 7,
+      "tanim": "Tarayıcının HTML kodunu okuyup bellekte oluşturduğu canlı nesne ağacıdır; JavaScript bu ağaçta değişiklik yaptığında ekran güncellenir.",
+      "ornek": "Sayfadaki bir düğmeye tıklandığında JavaScript'in ilgili metin düğümünü bulup ekrandaki yazıyı anında değiştirmesidir."
+    },
+    {
       "id": "asenkron-programlama-olay-dongusu-ve-promise",
       "kavram": "Asenkron Programlama, Olay Döngüsü ve Promise",
+      "hafta": 8,
       "tanim": "Tek iş parçacığında çalışan JavaScript'in uzun süren ağ veya zamanlayıcı işlerini beklerken sayfayı dondurmadan arka plana devretmesini sağlayan düzendir. Promise, iş bitince sonucu ya da hatayı haber vereceğini belirten söz nesnesidir.",
       "ornek": "Kafede kahve pişene kadar tezgah önünde beklemek yerine numara fişi alıp (Promise) masaya oturmak, sıra gelince kahveyi almaktır; /api/projeler isteğinde yükleniyor, hata ve boş durumları da benzer şekilde yönetilir."
     },
     {
       "id": "json-ve-rest",
       "kavram": "JSON ve REST",
+      "hafta": 8,
       "tanim": "JSON, veriyi metin biçiminde taşıyan ortak formattır. REST ise web API'lerini kaynaklara odaklanarak HTTP yöntemleri ve durum kodlarıyla kurallı biçimde tasarlama yaklaşımıdır.",
       "ornek": "İstemci ile sunucunun projeler listesini veya kayıt verisini ortak bir JSON yapısıyla alışveriş yapması ve kaynak adresleri üzerinden HTTP istekleri göndermesidir."
     },
     {
       "id": "frontend-framework-bilesen-props-ve-durum",
       "kavram": "Frontend Framework, Bileşen, Props ve Durum",
+      "hafta": 9,
       "tanim": "Frontend framework, veri değiştiğinde ekranı otomatik güncelleyen bildirimsel yapıdır (Arayüz = f(durum)). Bileşen tekrar kullanılabilir arayüz parçası; props üstten alta aktarılan girdi; durum (state) ise bileşenin değişebilen kendi verisidir.",
       "ornek": "Navigasyona her kavşakta sağa-sola dön demek yerine hedefi söylemek gibi arayüzü duruma göre tanımlamak; beğeni sayısı arttıkça düğme metninin veya sepetteki ürün sayısının otomatik güncellenmesidir."
     }
