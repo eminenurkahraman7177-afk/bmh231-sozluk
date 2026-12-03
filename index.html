@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMH231 Kavram Sözlüğü</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 id="courseTitle">BMH231 Kavram Sözlüğü</h1>
+      <p id="courseMeta" class="meta">Yükleniyor...</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Arama ve filtreleme">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Kavram, tanım veya örnek içinde ara..."
+        aria-label="Kavram ara"
+      />
+      <div id="weekFilters" class="week-filters" role="group" aria-label="Haftalara göre filtrele">
+        <button type="button" class="week-btn active" data-week="all">Tüm Haftalar</button>
+      </div>
+    </section>
+
+    <p id="resultCount" class="result-count"></p>
+
+    <section id="conceptsGrid" class="concepts-grid" aria-live="polite"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
