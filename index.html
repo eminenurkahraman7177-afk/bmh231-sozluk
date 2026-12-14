@@ -1,37 +1,82 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BMH231 Kavram Sözlüğü</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü – Emine Nur Kahraman</title>
+  <link rel="stylesheet" href="stil.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <h1 id="courseTitle">BMH231 Kavram Sözlüğü</h1>
-      <p id="courseMeta" class="meta">Yükleniyor...</p>
+  <header>
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web programlama dersinde işlenen temel kavramların haftalık özeti.</p>
+    <p>Emine Nur Kahraman</p>
+
+    <div class="arac-cubugu">
+      <label for="arama">Kavram Ara:</label>
+      <input type="search" id="arama" name="arama" placeholder="Terim yazın...">
+
+      <div class="haftalar">
+        <button type="button">Tümü</button>
+        <button type="button">Hafta 3</button>
+        <button type="button">Hafta 4</button>
+        <button type="button">Hafta 5</button>
+        <button type="button">Hafta 6</button>
+        <button type="button">Hafta 7</button>
+        <button type="button">Hafta 8</button>
+        <button type="button">Hafta 9</button>
+        <button type="button">Hafta 10</button>
+        <button type="button">Hafta 11</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="controls" aria-label="Arama ve filtreleme">
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Kavram, tanım veya örnek içinde ara..."
-        aria-label="Kavram ara"
-      />
-      <div id="weekFilters" class="week-filters" role="group" aria-label="Haftalara göre filtrele">
-        <button type="button" class="week-btn active" data-week="all">Tüm Haftalar</button>
-      </div>
-    </section>
+  <main>
+    <article class="kart">
+      <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+      <p class="etiket">Hafta 3</p>
+      <p>Alan adlarını sunucuların IP adreslerine çeviren sistem.</p>
+      <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazınca arka planda ilgili IP adresi bulunur.</p>
+    </article>
 
-    <p id="resultCount" class="result-count"></p>
+    <article class="kart">
+      <h2>HTTP <span class="ingilizce">HyperText Transfer Protocol</span></h2>
+      <p class="etiket">Hafta 3</p>
+      <p>Tarayıcı ile sunucu arasında veri alışverişini sağlayan temel iletişim kuralı.</p>
+      <p class="ornek"><strong>Örnek:</strong> Bir siteye girdiğimizde tarayıcı sunucudan sayfayı GET isteği ile ister.</p>
+    </article>
 
-    <section id="conceptsGrid" class="concepts-grid" aria-live="polite"></section>
+    <article class="kart">
+      <h2>Depo <span class="ingilizce">Repository</span></h2>
+      <p class="etiket">Hafta 4</p>
+      <p>Proje dosyalarının ve yapılan değişiklik geçmişinin saklandığı Git alanı.</p>
+      <p class="ornek"><strong>Örnek:</strong> GitHub üzerinde açtığımız bmh231-sozluk klasörü projenin deposudur.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Commit <span class="ingilizce">Commit</span></h2>
+      <p class="etiket">Hafta 4</p>
+      <p>Kodda yapılan değişikliklerin kısa bir notla Git geçmişine kaydedilmesi.</p>
+      <p class="ornek"><strong>Örnek:</strong> Dosyayı düzenledikten sonra git commit -m "kartlar eklendi" komutuyla kayıt alırız.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <p>Sayfadaki bölümlerin görevini anlamlı etiketlerle belirtme yöntemi.</p>
+      <p class="ornek"><strong>Örnek:</strong> Alt bilgi kısmı için div yerine doğrudan footer etiketi kullanmak.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Duyarlı Tasarım <span class="ingilizce">Responsive Design</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <p>Web sayfasının telefon, tablet ve bilgisayar ekranlarına göre şekil alması.</p>
+      <p class="ornek"><strong>Örnek:</strong> Bilgisayarda yan yana duran kartların telefonda alt alta sıralanması.</p>
+    </article>
   </main>
 
-  <script src="app.js"></script>
+  <footer>
+    <p>BMH231 – 16008125036 – 2026</p>
+  </footer>
 </body>
 </html>
