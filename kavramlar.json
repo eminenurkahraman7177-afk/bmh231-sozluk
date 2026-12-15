@@ -9,12 +9,16 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11
   ],
   "kavramlar": [
     {
       "id": "internet-ve-web",
       "kavram": "İnternet ve Web",
+      "terim": "İnternet ve Web",
+      "ingilizce": "Internet and Web",
       "hafta": 1,
       "tanim": "İnternet ağları birbirine bağlayan altyapıdır; Web ise bu altyapı üzerinde çalışan sayfa ve bağlantı sistemidir.",
       "ornek": "İnternet elindeki mandal kutusu gibiyse, Web kutudan çekip çamaşır astığın tek bir mandaldır."
@@ -22,6 +26,8 @@
     {
       "id": "statik-ve-dinamik-icerik",
       "kavram": "Statik ve Dinamik İçerik",
+      "terim": "Statik ve Dinamik İçerik",
+      "ingilizce": "Static and Dynamic Content",
       "hafta": 1,
       "tanim": "Statik içerik herkes için aynı kalan hazır dosyadır; dinamik içerik isteğe veya kişiye göre üretilir.",
       "ornek": "Kafedeki sabit duvar menüsü statiktir; masana gelen adisyondaki güncel tutar dinamiktir."
@@ -29,6 +35,8 @@
     {
       "id": "ip-adresi-ve-port",
       "kavram": "IP Adresi ve Port",
+      "terim": "IP Adresi ve Port",
+      "ingilizce": "IP Address and Port",
       "hafta": 2,
       "tanim": "IP adresi cihazın ağdaki adresidir; port ise o cihazda belirli bir hizmete açılan kapıdır.",
       "ornek": "Evdeki priz IP adresi gibiyse, üçlü prizdeki farklı yuvalar farklı cihazların girdiği portlardır."
@@ -36,6 +44,8 @@
     {
       "id": "dns",
       "kavram": "DNS",
+      "terim": "DNS",
+      "ingilizce": "Domain Name System",
       "hafta": 2,
       "tanim": "Sayısal IP adresleri yerine akılda kalıcı alan adlarını eşleştirip doğru adrese yönlendiren sistemdir.",
       "ornek": "Rehberde telefon numarasını ezberlemek yerine kişinin adını yazıp aramak gibidir."
@@ -43,6 +53,8 @@
     {
       "id": "http-ve-durumsuzluk",
       "kavram": "HTTP ve Durumsuzluk",
+      "terim": "HTTP ve Durumsuzluk",
+      "ingilizce": "HTTP and Statelessness",
       "hafta": 2,
       "tanim": "HTTP istek-yanıt iletişim kuralıdır; durumsuzluk ise her isteğin geçmişten bağımsız ele alınmasıdır.",
       "ornek": "Çamaşırhanede her seferinde kime ait olduğunu hatırlamayan makineye fiş veya jeton göstermektir."
@@ -50,6 +62,8 @@
     {
       "id": "https-ve-tls",
       "kavram": "HTTPS ve TLS",
+      "terim": "HTTPS ve TLS",
+      "ingilizce": "HTTPS and Transport Layer Security",
       "hafta": 2,
       "tanim": "İletişimi şifreleyerek araya girenlerin okumasını veya değiştirmesini önleyen ve sunucuyu doğrulayan yapıdır.",
       "ornek": "Notu açık kağıt yerine kilitli veya mühürlü zarfla göndermektir."
@@ -57,6 +71,8 @@
     {
       "id": "versiyon-kontrolu-ve-git",
       "kavram": "Versiyon Kontrolü ve Git",
+      "terim": "Versiyon Kontrolü ve Git",
+      "ingilizce": "Version Control and Git",
       "hafta": 4,
       "tanim": "Değişiklik geçmişini kaydedip geri dönmeyi ve çakışmadan birlikte çalışmayı sağlayan sistemdir.",
       "ornek": "Yemek yaparken ana tarifi bozmadan ayrı bir kağıtta baharat denemesi yapmak gibidir."
@@ -64,6 +80,8 @@
     {
       "id": "paket-yoneticisi-ve-package-json",
       "kavram": "Paket Yöneticisi ve package.json",
+      "terim": "Paket Yöneticisi ve package.json",
+      "ingilizce": "Package Manager and package.json",
       "hafta": 5,
       "tanim": "Hazır kod paketlerini kuran araçtır; package.json ise bağımlılıkları ve komutları tutan dosyadır.",
       "ornek": "Dolap kurarken vida ve menteşeleri tek tek dökmek yerine hazır hırdavat seti ve parça listesi kullanmaktır."
@@ -71,6 +89,8 @@
     {
       "id": "semantik-html-ve-erisilebilirlik",
       "kavram": "Semantik HTML ve Erişilebilirlik",
+      "terim": "Semantik HTML ve Erişilebilirlik",
+      "ingilizce": "Semantic HTML and Accessibility",
       "hafta": 6,
       "tanim": "Anlamlı HTML etiketleri kullanmak ve sayfayı herkesin kolayca kullanabilmesini sağlamaktır.",
       "ornek": "Mutfakta tuz, şeker ve un kavanozlarının üzerine ne olduğu yazar etiket yapıştırmaktır."
@@ -78,6 +98,8 @@
     {
       "id": "kutu-modeli-ve-box-sizing",
       "kavram": "Kutu Modeli ve box-sizing",
+      "terim": "Kutu Modeli ve box-sizing",
+      "ingilizce": "Box Model and box-sizing",
       "hafta": 6,
       "tanim": "Ögenin iç boşluk, kenarlık ve dış boşluk düzenidir; border-box toplam genişliği sabit tutar.",
       "ornek": "Kargo kutusunun içindeki köpük iç boşluk, karton kalınlığı kenarlık, dışındaki mesafe dış boşluktur."
@@ -85,6 +107,8 @@
     {
       "id": "flexbox-ve-grid",
       "kavram": "Flexbox ve Grid",
+      "terim": "Flexbox ve Grid",
+      "ingilizce": "Flexbox and Grid",
       "hafta": 6,
       "tanim": "Flexbox tek eksende hizalama yapar; Grid ise satır ve sütundan oluşan iki boyutlu yerleşim kurar.",
       "ornek": "Kitapları tek rafta sıraya dizmek Flexbox, ayakkabılığı göz göz bölmek Grid'dir."
@@ -92,13 +116,26 @@
     {
       "id": "dom",
       "kavram": "DOM",
+      "terim": "DOM",
+      "ingilizce": "Document Object Model",
       "hafta": 7,
       "tanim": "Tarayıcının HTML'den oluşturduğu ve JavaScript ile değiştirilebilen canlı belge yapısıdır.",
       "ornek": "Kumandadaki tuşa basınca ekrandaki kanal veya ses göstergesinin anında değişmesidir."
     },
     {
+      "id": "olay-dinleyicileri-ve-delegasyon",
+      "kavram": "Olay Dinleyicileri ve Delegasyon",
+      "terim": "Olay Dinleyicileri ve Delegasyon",
+      "ingilizce": "Event Listeners and Event Delegation",
+      "hafta": 7,
+      "tanim": "Tıklama ya da tuş basımı gibi hareketleri yakalamak ve alt ögeleri tek bir ana kutu üzerinden kontrol etmektir.",
+      "ornek": "Odadaki her lambaya ayrı düğme koymak yerine girişteki tek anahtardan hepsini yönetmek gibidir."
+    },
+    {
       "id": "asenkron-programlama-olay-dongusu-ve-promise",
       "kavram": "Asenkron Programlama, Olay Döngüsü ve Promise",
+      "terim": "Asenkron Programlama, Olay Döngüsü ve Promise",
+      "ingilizce": "Asynchronous Programming, Event Loop and Promise",
       "hafta": 8,
       "tanim": "Uzun süren işler beklenirken arayüzü kilitlemeyen yapı ve sonucu bildirilecek işi temsil eden nesnedir.",
       "ornek": "Fırında kek pişerken mutfakta dikilmek yerine zamanlayıcı kurup başka işle ilgilenmektir."
@@ -106,16 +143,101 @@
     {
       "id": "json-ve-rest",
       "kavram": "JSON ve REST",
+      "terim": "JSON ve REST",
+      "ingilizce": "JSON and REST",
       "hafta": 8,
       "tanim": "JSON ortak veri taşıma biçimi, REST ise kaynaklar üzerinden düzenli istek atma yaklaşımıdır.",
       "ornek": "Marketten sipariş verirken herkesin anladığı ortak liste formatını kullanmak gibidir."
     },
     {
+      "id": "http-metotlari-ve-durum-kodlari",
+      "kavram": "HTTP Metotları ve Durum Kodları",
+      "terim": "HTTP Metotları ve Durum Kodları",
+      "ingilizce": "HTTP Methods and Status Codes",
+      "hafta": 8,
+      "tanim": "Veri isteme veya silme gibi niyeti metotlar söyler, 200 ya da 404 gibi sayılar da sonucun ne olduğunu bildirir.",
+      "ornek": "Kargocuya paketi bırakacağını söylemek metot, kapıda kimseyi bulamayıp not bırakması durum kodudur."
+    },
+    {
       "id": "frontend-framework-bilesen-props-ve-durum",
       "kavram": "Frontend Framework, Bileşen, Props ve Durum",
+      "terim": "Frontend Framework, Bileşen, Props ve Durum",
+      "ingilizce": "Frontend Framework, Component, Props and State",
       "hafta": 9,
       "tanim": "Veri değiştikçe arayüzü güncelleyen yapı; bileşen parça, props dış girdi, durum ise kendi verisidir.",
       "ornek": "Şarj yüzdesi düştükçe pil simgesinin ve uyarının kendi kendine değişmesidir."
+    },
+    {
+      "id": "spa-ve-istemci-yonlendirme",
+      "kavram": "SPA ve İstemci Yönlendirme",
+      "terim": "SPA ve İstemci Yönlendirme",
+      "ingilizce": "Single Page Application and Client-Side Routing",
+      "hafta": 9,
+      "tanim": "Sayfayı baştan yüklemeden sadece değişen orta kısmı yenileyerek ekranlar arasında geçiş yapma yöntemidir.",
+      "ornek": "Defterin kapağını kapatıp yeni defter açmak yerine sadece bir sonraki sayfayı çevirmek gibidir."
+    },
+    {
+      "id": "ssr-ve-ssg",
+      "kavram": "SSR ve SSG",
+      "terim": "SSR ve SSG",
+      "ingilizce": "Server-Side Rendering and Static Site Generation",
+      "hafta": 10,
+      "tanim": "SSR sayfayı her gelen istekte sunucuda o an hazırlar, SSG ise site yayına girmeden önceden üretip bekletir.",
+      "ornek": "Çay istediğinde demliği yeni demlemek SSR, termosun içindeki hazır çayı bardağa doldurmak SSG gibidir."
+    },
+    {
+      "id": "meta-framework-ve-hydration",
+      "kavram": "Meta-Framework ve Hydration",
+      "terim": "Meta-Framework ve Hydration",
+      "ingilizce": "Meta-Framework and Hydration",
+      "hafta": 10,
+      "tanim": "Sayfa yapısını ve yönlendirmeyi hazır sunan çatı meta-framework, gelen durgun HTML'e tıklama özelliği kazandırmak hydration'dır.",
+      "ornek": "Kuru süngeri suyla ıslatıp yumuşak ve işlevsel hale getirmek hydration gibidir."
+    },
+    {
+      "id": "csr-ve-isr",
+      "kavram": "CSR ve ISR",
+      "terim": "CSR ve ISR",
+      "ingilizce": "Client-Side Rendering and Incremental Static Regeneration",
+      "hafta": 10,
+      "tanim": "CSR sayfayı kullanıcının tarayıcısında çizer, ISR ise hazır duran sayfaları belli aralıklarla arka planda tazeler.",
+      "ornek": "Buzdolabındaki sütü bitmeden belli aralıklarla yenileyip her açtığında taze bulmak ISR gibidir."
+    },
+    {
+      "id": "backend-api-ve-middleware",
+      "kavram": "Backend, API ve Middleware",
+      "terim": "Backend, API ve Middleware",
+      "ingilizce": "Backend, API and Middleware",
+      "hafta": 11,
+      "tanim": "Arka plandaki işleri backend yürütür, dışarıyla iletişimi API kurar, arada yetki ve veri kontrolünü middleware yapar.",
+      "ornek": "Kargo poşetini açmadan önce tartıp hasarlı mı diye bakan görevli middleware gibidir."
+    },
+    {
+      "id": "veritabani-orm-ve-kimlik-dogrulama",
+      "kavram": "Veritabanı, ORM ve Kimlik Doğrulama",
+      "terim": "Veritabanı, ORM ve Kimlik Doğrulama",
+      "ingilizce": "Database, ORM and Authentication",
+      "hafta": 11,
+      "tanim": "Bilgileri kalıcı tutan yer veritabanı, tabloları kod gibi yöneten araç ORM, girenin kim olduğunu kontrol eden yapı kimlik doğrulamadır.",
+      "ornek": "Bavulun kilidini açıp içindekini görmek kimlik doğrulama, eşyaları çekmecelere dizmek veritabanıdır."
+    },
+    {
+      "id": "cors-ve-cevre-degiskenleri",
+      "kavram": "CORS ve Çevre Değişkenleri",
+      "terim": "CORS ve Çevre Değişkenleri",
+      "ingilizce": "CORS and Environment Variables",
+      "hafta": 11,
+      "tanim": "CORS farklı adreslerden gelen isteklere izin verilip verilmeyeceğini belirler, çevre değişkenleri ise şifreleri koddan gizler.",
+      "ornek": "İlaç kutusunu çocukların ulaşamayacağı yüksek rafa kaldırmak çevre değişkeni kullanmaktır."
+    },
+    {
+      "id": "onbellekleme-ve-rate-limiting",
+      "kavram": "Önbellekleme ve Rate Limiting",
+      "terim": "Önbellekleme ve Rate Limiting",
+      "ingilizce": "Caching and Rate Limiting",
+      "hafta": 11,
+      "tanim": "Sık bakılan veriyi hızlı gelsin diye yakın yerde tutmak önbellekleme, aynı yerden gelen aşırı isteği sınırlamak rate limiting'dir.",
+      "ornek": "Şarj kablosunu çantanın en derin gözü yerine cebinde taşımak önbellekleme, musluğu tek seferde sonuna kadar açmamak rate limiting'dir."
     }
   ]
 }
