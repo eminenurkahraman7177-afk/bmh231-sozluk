@@ -14,7 +14,7 @@
   ],
   "kavramlar": [
     {
-      "id": "ip-adresi-ve-port",
+      "id": "01",
       "kavram": "IP Adresi ve Port",
       "terim": "IP Adresi ve Port",
       "ingilizce": "IP Address and Port",
@@ -23,7 +23,7 @@
       "ornek": "Evdeki priz IP adresi gibiyse, üçlü prizdeki farklı yuvalar farklı cihazların girdiği portlardır."
     },
     {
-      "id": "dns",
+      "id": "02",
       "kavram": "DNS",
       "terim": "DNS",
       "ingilizce": "Domain Name System",
@@ -32,7 +32,7 @@
       "ornek": "Rehberde telefon numarasını ezberlemek yerine kişinin adını yazıp aramak gibidir."
     },
     {
-      "id": "http-ve-durumsuzluk",
+      "id": "03",
       "kavram": "HTTP ve Durumsuzluk",
       "terim": "HTTP ve Durumsuzluk",
       "ingilizce": "HTTP and Statelessness",
@@ -41,7 +41,7 @@
       "ornek": "Çamaşırhanede her seferinde kime ait olduğunu hatırlamayan makineye fiş veya jeton göstermektir."
     },
     {
-      "id": "https-ve-tls",
+      "id": "04",
       "kavram": "HTTPS ve TLS",
       "terim": "HTTPS ve TLS",
       "ingilizce": "HTTPS and Transport Layer Security",
@@ -50,7 +50,7 @@
       "ornek": "Notu açık kağıt yerine kilitli veya mühürlü zarfla göndermektir."
     },
     {
-      "id": "versiyon-kontrolu-ve-git",
+      "id": "05",
       "kavram": "Versiyon Kontrolü ve Git",
       "terim": "Versiyon Kontrolü ve Git",
       "ingilizce": "Version Control and Git",
@@ -59,7 +59,7 @@
       "ornek": "Yemek yaparken ana tarifi bozmadan ayrı bir kağıtta baharat denemesi yapmak gibidir."
     },
     {
-      "id": "paket-yoneticisi-ve-package-json",
+      "id": "06",
       "kavram": "Paket Yöneticisi ve package.json",
       "terim": "Paket Yöneticisi ve package.json",
       "ingilizce": "Package Manager and package.json",
@@ -68,7 +68,7 @@
       "ornek": "Dolap kurarken vida ve menteşeleri tek tek dökmek yerine hazır hırdavat seti ve parça listesi kullanmaktır."
     },
     {
-      "id": "semantik-html-ve-erisilebilirlik",
+      "id": "07",
       "kavram": "Semantik HTML ve Erişilebilirlik",
       "terim": "Semantik HTML ve Erişilebilirlik",
       "ingilizce": "Semantic HTML and Accessibility",
@@ -77,7 +77,7 @@
       "ornek": "Mutfakta tuz, şeker ve un kavanozlarının üzerine ne olduğu yazar etiket yapıştırmaktır."
     },
     {
-      "id": "kutu-modeli-ve-box-sizing",
+      "id": "08",
       "kavram": "Kutu Modeli ve box-sizing",
       "terim": "Kutu Modeli ve box-sizing",
       "ingilizce": "Box Model and box-sizing",
@@ -86,7 +86,7 @@
       "ornek": "Kargo kutusunun içindeki köpük iç boşluk, karton kalınlığı kenarlık, dışındaki mesafe dış boşluktur."
     },
     {
-      "id": "flexbox-ve-grid",
+      "id": "09",
       "kavram": "Flexbox ve Grid",
       "terim": "Flexbox ve Grid",
       "ingilizce": "Flexbox and Grid",
@@ -95,7 +95,7 @@
       "ornek": "Kitapları tek rafta sıraya dizmek Flexbox, ayakkabılığı göz göz bölmek Grid'dir."
     },
     {
-      "id": "dom",
+      "id": "10",
       "kavram": "DOM",
       "terim": "DOM",
       "ingilizce": "Document Object Model",
@@ -104,7 +104,7 @@
       "ornek": "Kumandadaki tuşa basınca ekrandaki kanal veya ses göstergesinin anında değişmesidir."
     },
     {
-      "id": "olay-dinleyicileri-ve-delegasyon",
+      "id": "11",
       "kavram": "Olay Dinleyicileri ve Delegasyon",
       "terim": "Olay Dinleyicileri ve Delegasyon",
       "ingilizce": "Event Listeners and Event Delegation",
@@ -113,7 +113,7 @@
       "ornek": "Odadaki her lambaya ayrı düğme koymak yerine girişteki tek anahtardan hepsini yönetmek gibidir."
     },
     {
-      "id": "asenkron-programlama-olay-dongusu-ve-promise",
+      "id": "12",
       "kavram": "Asenkron Programlama, Olay Döngüsü ve Promise",
       "terim": "Asenkron Programlama, Olay Döngüsü ve Promise",
       "ingilizce": "Asynchronous Programming, Event Loop and Promise",
@@ -122,7 +122,7 @@
       "ornek": "Fırında kek pişerken mutfakta dikilmek yerine zamanlayıcı kurup başka işle ilgilenmektir."
     },
     {
-      "id": "json-ve-rest",
+      "id": "13",
       "kavram": "JSON ve REST",
       "terim": "JSON ve REST",
       "ingilizce": "JSON and REST",
@@ -131,7 +131,7 @@
       "ornek": "Marketten sipariş verirken herkesin anladığı ortak liste formatını kullanmak gibidir."
     },
     {
-      "id": "http-metotlari-ve-durum-kodlari",
+      "id": "14",
       "kavram": "HTTP Metotları ve Durum Kodları",
       "terim": "HTTP Metotları ve Durum Kodları",
       "ingilizce": "HTTP Methods and Status Codes",
@@ -140,7 +140,7 @@
       "ornek": "Kargocuya paketi bırakacağını söylemek metot, kapıda kimseyi bulamayıp not bırakması durum kodudur."
     },
     {
-      "id": "frontend-framework-bilesen-props-ve-durum",
+      "id": "15",
       "kavram": "Frontend Framework, Bileşen, Props ve Durum",
       "terim": "Frontend Framework, Bileşen, Props ve Durum",
       "ingilizce": "Frontend Framework, Component, Props and State",
@@ -149,7 +149,7 @@
       "ornek": "Şarj yüzdesi düştükçe pil simgesinin ve uyarının kendi kendine değişmesidir."
     },
     {
-      "id": "spa-ve-istemci-yonlendirme",
+      "id": "16",
       "kavram": "SPA ve İstemci Yönlendirme",
       "terim": "SPA ve İstemci Yönlendirme",
       "ingilizce": "Single Page Application and Client-Side Routing",
@@ -158,7 +158,7 @@
       "ornek": "Defterin kapağını kapatıp yeni defter açmak yerine sadece bir sonraki sayfayı çevirmek gibidir."
     },
     {
-      "id": "ssr-ve-ssg",
+      "id": "17",
       "kavram": "SSR ve SSG",
       "terim": "SSR ve SSG",
       "ingilizce": "Server-Side Rendering and Static Site Generation",
@@ -167,7 +167,7 @@
       "ornek": "Çay istediğinde demliği yeni demlemek SSR, termosun içindeki hazır çayı bardağa doldurmak SSG gibidir."
     },
     {
-      "id": "meta-framework-ve-hydration",
+      "id": "18",
       "kavram": "Meta-Framework ve Hydration",
       "terim": "Meta-Framework ve Hydration",
       "ingilizce": "Meta-Framework and Hydration",
@@ -176,7 +176,7 @@
       "ornek": "Kuru süngeri suyla ıslatıp yumuşak ve işlevsel hale getirmek hydration gibidir."
     },
     {
-      "id": "csr-ve-isr",
+      "id": "19",
       "kavram": "CSR ve ISR",
       "terim": "CSR ve ISR",
       "ingilizce": "Client-Side Rendering and Incremental Static Regeneration",
@@ -185,7 +185,7 @@
       "ornek": "Buzdolabındaki sütü bitmeden belli aralıklarla yenileyip her açtığında taze bulmak ISR gibidir."
     },
     {
-      "id": "backend-api-ve-middleware",
+      "id": "20",
       "kavram": "Backend, API ve Middleware",
       "terim": "Backend, API ve Middleware",
       "ingilizce": "Backend, API and Middleware",
@@ -194,7 +194,7 @@
       "ornek": "Kargo poşetini açmadan önce tartıp hasarlı mı diye bakan görevli middleware gibidir."
     },
     {
-      "id": "veritabani-orm-ve-kimlik-dogrulama",
+      "id": "21",
       "kavram": "Veritabanı, ORM ve Kimlik Doğrulama",
       "terim": "Veritabanı, ORM ve Kimlik Doğrulama",
       "ingilizce": "Database, ORM and Authentication",
@@ -203,7 +203,7 @@
       "ornek": "Bavulun kilidini açıp içindekini görmek kimlik doğrulama, eşyaları çekmecelere dizmek veritabanıdır."
     },
     {
-      "id": "cors-ve-cevre-degiskenleri",
+      "id": "22",
       "kavram": "CORS ve Çevre Değişkenleri",
       "terim": "CORS ve Çevre Değişkenleri",
       "ingilizce": "CORS and Environment Variables",
@@ -212,7 +212,7 @@
       "ornek": "İlaç kutusunu çocukların ulaşamayacağı yüksek rafa kaldırmak çevre değişkeni kullanmaktır."
     },
     {
-      "id": "onbellekleme-ve-rate-limiting",
+      "id": "23",
       "kavram": "Önbellekleme ve Rate Limiting",
       "terim": "Önbellekleme ve Rate Limiting",
       "ingilizce": "Caching and Rate Limiting",
@@ -221,7 +221,7 @@
       "ornek": "Şarj kablosunu çantanın en derin gözü yerine cebinde taşımak önbellekleme, musluğu tek seferde sonuna kadar açmamak rate limiting'dir."
     },
     {
-    "id": 27,
+    "id": "24",
     "terim": "Önbellek",
     "ingilizce": "Cache",
     "hafta": 10,
@@ -229,7 +229,7 @@
     "ornek": "Her gün aynı kahveciden sipariş verince barista damak tadımı ezberliyor, bir dahaki sefere baştan sormadan hemen hazırlıyor."
   },
   {
-    "id": 28,
+    "id": "25",
     "terim": "Yerel Depolama",
     "ingilizce": "Local Storage",
     "hafta": 10,
@@ -237,12 +237,52 @@
     "ornek": "Yolda otobüs beklerken not defterine yarım bıraktığım alışveriş listesini yazıp telefonu kapatsam da akşam tekrar açınca aynı satırda duruyor."
   },
   {
-    "id": 29,
+    "id": "26",
     "terim": "Dağıtım",
     "ingilizce": "Deployment",
     "hafta": 11,
     "tanim": "Hazırlanan bir çalışmanın başkalarının da erişebileceği canlı ortama alınması.",
     "ornek": "Evde özenle paketleyip hazırladığımız kargoyu kargo şubesine teslim edince artık karşı tarafın eline ulaşma süreci başlamış oluyor."
+  },
+    {
+    "id": "27",
+    "terim": "Sürüm Kontrolü",
+    "ingilizce": "Version Control",
+    "hafta": 11,
+    "tanim": "Bir dosyada yapılan her değişikliği adım adım kayıt altına alıp gerektiğinde eski haline dönebilme düzeni.",
+    "ornek": "Yemek yaparken tuzu fazla kaçırınca baştan malzeme aramak yerine tarifin önceki adımına dönebilmek gibi, bozulan kısmı geri almayı kolaylaştırıyor."
+  },
+  {
+    "id": "28",
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 10,
+    "tanim": "Verileri anahtar ve değer ikilileri halinde düzenli ve okunabilir biçimde taşıyan metin formatı.",
+    "ornek": "Marketten alınacak şeyleri rastgele kağıda karalamak yerine reyon adına göre alt alta listeleyince alışverişte aradığını daha çabuk buluyorsun."
+  },
+  {
+    "id": "29",
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 10,
+    "tanim": "İki farklı yazılımın birbirine istek gönderip belirlenen kurallar üzerinden veri alışverişi yapmasını sağlayan arayüz.",
+    "ornek": "Restoranda mutfağa kendin girmeden garsona sipariş verip yemeğin masana gelmesi gibi, iki tarafın kurallı bir aracıyla işini halletmesini sağlıyor."
+  },
+  {
+    "id": "30",
+    "terim": "Duyarlı Izgara",
+    "ingilizce": "Responsive Grid",
+    "hafta": 11,
+    "tanim": "Ekran genişliğine göre sütun ve kart yerleşimini otomatik ayarlayan düzen yapısı.",
+    "ornek": "Masada yan yana duran dört defteri dar bir rafa koyarken tek sıra halinde üst üste dizmek gibi, alana göre yerleşimi sıkıştırmadan uyarlıyor."
+  },
+  {
+    "id": "31",
+    "terim": "Doğrulama",
+    "ingilizce": "Validation",
+    "hafta": 10,
+    "tanim": "Girilen bilginin beklenen biçim ve kurallara uygun olup olmadığının işlem yapılmadan önce kontrol edilmesi.",
+    "ornek": "Evden çıkmadan önce kapının kilidini çekip kolunu tekrar yoklamak gibi, eksik veya yanlış bir şey varsa daha baştan fark etmeni sağlıyor."
   }
   ]
 }
