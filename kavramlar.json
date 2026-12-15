@@ -2,8 +2,7 @@
   "ders": "BMH231 Web Programlama",
   "ogretim_uyesi": "Dr. Öğr. Üyesi Çağrı Arısoy",
   "haftalar": [
-    1,
-    2,
+    3,
     4,
     5,
     6,
@@ -15,29 +14,11 @@
   ],
   "kavramlar": [
     {
-      "id": "internet-ve-web",
-      "kavram": "İnternet ve Web",
-      "terim": "İnternet ve Web",
-      "ingilizce": "Internet and Web",
-      "hafta": 1,
-      "tanim": "İnternet ağları birbirine bağlayan altyapıdır; Web ise bu altyapı üzerinde çalışan sayfa ve bağlantı sistemidir.",
-      "ornek": "İnternet elindeki mandal kutusu gibiyse, Web kutudan çekip çamaşır astığın tek bir mandaldır."
-    },
-    {
-      "id": "statik-ve-dinamik-icerik",
-      "kavram": "Statik ve Dinamik İçerik",
-      "terim": "Statik ve Dinamik İçerik",
-      "ingilizce": "Static and Dynamic Content",
-      "hafta": 1,
-      "tanim": "Statik içerik herkes için aynı kalan hazır dosyadır; dinamik içerik isteğe veya kişiye göre üretilir.",
-      "ornek": "Kafedeki sabit duvar menüsü statiktir; masana gelen adisyondaki güncel tutar dinamiktir."
-    },
-    {
       "id": "ip-adresi-ve-port",
       "kavram": "IP Adresi ve Port",
       "terim": "IP Adresi ve Port",
       "ingilizce": "IP Address and Port",
-      "hafta": 2,
+      "hafta": 3,
       "tanim": "IP adresi cihazın ağdaki adresidir; port ise o cihazda belirli bir hizmete açılan kapıdır.",
       "ornek": "Evdeki priz IP adresi gibiyse, üçlü prizdeki farklı yuvalar farklı cihazların girdiği portlardır."
     },
@@ -46,7 +27,7 @@
       "kavram": "DNS",
       "terim": "DNS",
       "ingilizce": "Domain Name System",
-      "hafta": 2,
+      "hafta": 3,
       "tanim": "Sayısal IP adresleri yerine akılda kalıcı alan adlarını eşleştirip doğru adrese yönlendiren sistemdir.",
       "ornek": "Rehberde telefon numarasını ezberlemek yerine kişinin adını yazıp aramak gibidir."
     },
@@ -55,7 +36,7 @@
       "kavram": "HTTP ve Durumsuzluk",
       "terim": "HTTP ve Durumsuzluk",
       "ingilizce": "HTTP and Statelessness",
-      "hafta": 2,
+      "hafta": 3,
       "tanim": "HTTP istek-yanıt iletişim kuralıdır; durumsuzluk ise her isteğin geçmişten bağımsız ele alınmasıdır.",
       "ornek": "Çamaşırhanede her seferinde kime ait olduğunu hatırlamayan makineye fiş veya jeton göstermektir."
     },
@@ -64,7 +45,7 @@
       "kavram": "HTTPS ve TLS",
       "terim": "HTTPS ve TLS",
       "ingilizce": "HTTPS and Transport Layer Security",
-      "hafta": 2,
+      "hafta": 3,
       "tanim": "İletişimi şifreleyerek araya girenlerin okumasını veya değiştirmesini önleyen ve sunucuyu doğrulayan yapıdır.",
       "ornek": "Notu açık kağıt yerine kilitli veya mühürlü zarfla göndermektir."
     },
