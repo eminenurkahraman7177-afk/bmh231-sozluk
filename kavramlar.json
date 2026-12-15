@@ -219,6 +219,30 @@
       "hafta": 11,
       "tanim": "Sık bakılan veriyi hızlı gelsin diye yakın yerde tutmak önbellekleme, aynı yerden gelen aşırı isteği sınırlamak rate limiting'dir.",
       "ornek": "Şarj kablosunu çantanın en derin gözü yerine cebinde taşımak önbellekleme, musluğu tek seferde sonuna kadar açmamak rate limiting'dir."
-    }
+    },
+    {
+    "id": 27,
+    "terim": "Önbellek",
+    "ingilizce": "Cache",
+    "hafta": 10,
+    "tanim": "Sık kullanılan verilerin daha hızlı açılması için geçici olarak yakında saklanması.",
+    "ornek": "Her gün aynı kahveciden sipariş verince barista damak tadımı ezberliyor, bir dahaki sefere baştan sormadan hemen hazırlıyor."
+  },
+  {
+    "id": 28,
+    "terim": "Yerel Depolama",
+    "ingilizce": "Local Storage",
+    "hafta": 10,
+    "tanim": "Tarayıcıda küçük verilerin sayfa yenilense bile silinmeden saklanabilmesi.",
+    "ornek": "Yolda otobüs beklerken not defterine yarım bıraktığım alışveriş listesini yazıp telefonu kapatsam da akşam tekrar açınca aynı satırda duruyor."
+  },
+  {
+    "id": 29,
+    "terim": "Dağıtım",
+    "ingilizce": "Deployment",
+    "hafta": 11,
+    "tanim": "Hazırlanan bir çalışmanın başkalarının da erişebileceği canlı ortama alınması.",
+    "ornek": "Evde özenle paketleyip hazırladığımız kargoyu kargo şubesine teslim edince artık karşı tarafın eline ulaşma süreci başlamış oluyor."
+  }
   ]
 }
