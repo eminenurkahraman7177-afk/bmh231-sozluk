@@ -2,52 +2,54 @@ const kartAlani = document.getElementById("kart-alani");
 let kavramlar = [];
 
 function kartlariCiz(liste) {
-  if (!kartAlani) return;
+  if (!kartAlani) {
+    return;
+  }
 
   kartAlani.textContent = "";
 
-  if (liste.length === 0) {
-    const p = document.createElement("p");
-    p.textContent = "Kavram bulunamadı.";
-    kartAlani.appendChild(p);
+  if (!liste || liste.length === 0) {
+    const bosP = document.createElement("p");
+    bosP.textContent = "Gösterilecek kavram yok.";
+    kartAlani.appendChild(bosP);
     return;
   }
 
   for (let i = 0; i < liste.length; i++) {
-    const k = liste[i];
+    const kavram = liste[i];
 
     const kart = document.createElement("article");
     kart.className = "kart";
 
-    const h2 = document.createElement("h2");
-    h2.textContent = k.terim || k.kavram || "";
+    const baslik = document.createElement("h2");
+    baslik.textContent = kavram.terim || kavram.kavram || "";
 
-    if (k.ingilizce) {
-      const span = document.createElement("span");
-      span.className = "ingilizce";
-      span.textContent = " (" + k.ingilizce + ")";
-      h2.appendChild(span);
+    if (kavram.ingilizce) {
+      const ing = document.createElement("span");
+      ing.className = "ingilizce";
+      ing.textContent = " (" + kavram.ingilizce + ")";
+      baslik.appendChild(ing);
     }
 
     const hafta = document.createElement("p");
     hafta.className = "etiket";
-    hafta.textContent = "Hafta " + (k.hafta || "");
+    hafta.textContent = "Hafta " + (kavram.hafta || "");
 
     const tanim = document.createElement("p");
-    tanim.textContent = k.tanim || "";
+    tanim.textContent = kavram.tanim || "";
 
     const ornek = document.createElement("p");
     ornek.className = "ornek";
 
-    const strong = document.createElement("strong");
-    strong.textContent = "Örnek: ";
+    const ornekBaslik = document.createElement("strong");
+    ornekBaslik.textContent = "Örnek: ";
 
-    const ornekMetin = document.createTextNode(k.ornek || "");
+    const ornekMetin = document.createTextNode(kavram.ornek || "");
 
-    ornek.appendChild(strong);
+    ornek.appendChild(ornekBaslik);
     ornek.appendChild(ornekMetin);
 
-    kart.appendChild(h2);
+    kart.appendChild(baslik);
     kart.appendChild(hafta);
     kart.appendChild(tanim);
     kart.appendChild(ornek);
@@ -62,19 +64,25 @@ async function kavramlariYukle() {
   }
 
   try {
-    const res = await fetch("kavramlar.json");
-    if (!res.ok) {
-      throw new Error("HTTP " + res.status);
+    const yanit = await fetch("kavramlar.json");
+    if (!yanit.ok) {
+      throw new Error("HTTP " + yanit.status);
     }
 
-    const veri = await res.json();
-    kavramlar = Array.isArray(veri) ? veri : (veri.kavramlar || []);
+    const veri = await yanit.json();
+    if (Array.isArray(veri)) {
+      kavramlar = veri;
+    } else if (veri && Array.isArray(veri.kavramlar)) {
+      kavramlar = veri.kavramlar;
+    } else {
+      kavramlar = [];
+    }
 
     kartlariCiz(kavramlar);
-  } catch (err) {
-    console.log("Hata:", err);
+  } catch (hata) {
+    console.log("Hata oluştu:", hata);
     if (kartAlani) {
-      kartAlani.textContent = "Kavramlar yüklenirken hata oluştu.";
+      kartAlani.textContent = "Kavramlar yüklenemedi.";
     }
   }
 }
