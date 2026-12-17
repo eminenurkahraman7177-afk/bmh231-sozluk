@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="tr">
+  
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BMH231 Kavram Sözlüğü – Emine Nur Kahraman</title>
   <link rel="stylesheet" href="stil.css">
 </head>
+  
 <body>
   <header>
     <h1>BMH231 Kavram Sözlüğü</h1>
@@ -30,6 +32,7 @@
         <button type="button" data-hafta="10">Hafta 10</button>
         <button type="button" data-hafta="11">Hafta 11</button>
       </div>
+      
     </div>
   </header>
 
@@ -41,106 +44,10 @@
     <p>BMH231 – 16008125036 – 2026</p>
   </footer>
 
-  <script>
-    var listeAlani = document.getElementById("kart-alani");
-    var aramaInput = document.getElementById("arama");
-    var haftaTuslari = document.querySelectorAll(".haftalar button");
-
-    var veriler = [];
-    var aktifHafta = "tum";
-
-    function ekranıGuncelle() {
-      var kelime = aramaInput.value.toLowerCase().trim();
-      listeAlani.innerHTML = "";
-
-      var bulunan = 0;
-
-      for (var i = 0; i < veriler.length; i++) {
-        var kayit = veriler[i];
-
-        if (aktifHafta !== "tum" && String(kayit.hafta) !== aktifHafta) {
-          continue;
-        }
-
-        var ad = (kayit.terim || kayit.kavram || "").toLowerCase();
-        var ing = (kayit.ingilizce || "").toLowerCase();
-        var aciklama = (kayit.tanim || "").toLowerCase();
-        var ornekMetin = (kayit.ornek || "").toLowerCase();
-
-        if (
-          kelime !== "" &&
-          ad.indexOf(kelime) === -1 &&
-          ing.indexOf(kelime) === -1 &&
-          aciklama.indexOf(kelime) === -1 &&
-          ornekMetin.indexOf(kelime) === -1
-        ) {
-          continue;
-        }
-
-        bulunan++;
-
-        var kart = document.createElement("article");
-        kart.className = "kart";
-
-        var baslik = kayit.terim || kayit.kavram || "";
-        var ingSpan = "";
-        if (kayit.ingilizce) {
-          ingSpan = ' <span class="ingilizce">' + kayit.ingilizce + "</span>";
-        }
-
-        kart.innerHTML =
-          "<h2>" + baslik + ingSpan + "</h2>" +
-          '<p class="etiket">Hafta ' + kayit.hafta + "</p>" +
-          "<p>" + (kayit.tanim || "") + "</p>" +
-          '<p class="ornek"><strong>Örnek:</strong> ' + (kayit.ornek || "") + "</p>";
-
-        listeAlani.appendChild(kart);
-      }
-
-      if (bulunan === 0) {
-        listeAlani.innerHTML = "<p>Sonuç çıkmadı.</p>";
-      }
-    }
-
-    for (var j = 0; j < haftaTuslari.length; j++) {
-      haftaTuslari[j].addEventListener("click", function () {
-        aktifHafta = this.getAttribute("data-hafta");
-
-        for (var k = 0; k < haftaTuslari.length; k++) {
-          haftaTuslari[k].classList.remove("aktif");
-        }
-        this.classList.add("aktif");
-
-        ekranıGuncelle();
-      });
-    }
-
-    aramaInput.addEventListener("input", function () {
-      ekranıGuncelle();
-    });
-
-    fetch("kavramlar.json")
-      .then(function (res) {
-        return res.json();
-      })
-      .then(function (data) {
-        if (Array.isArray(data)) {
-          veriler = data;
-        } else if (data && data.kavramlar) {
-          veriler = data.kavramlar;
-        } else {
-          veriler = [];
-        }
-        ekranıGuncelle();
-      })
-      .catch(function () {
-        listeAlani.innerHTML = "<p>JSON dosyası okunamadı.</p>";
-      });
-  </script>
-  
-  <script src="betik.js" defer> 
-  
+  <script src="betik.js" defer>
+    
   </script>
   
 </body>
+  
 </html>
