@@ -1,5 +1,19 @@
 const kartAlani = document.getElementById("kart-alani");
+const aramaKutusu = document.getElementById("arama-kutusu");
+const sonucSayaci = document.getElementById("sonuc-sayaci");
+const bosMesaj = document.getElementById("bos-mesaj");
+
 let kavramlar = [];
+
+function trKucult(metin) {
+  return String(metin || "").toLocaleLowerCase("tr");
+}
+
+function sayaciGuncelle(adet) {
+  if (sonucSayaci) {
+    sonucSayaci.textContent = adet + " kavram gösteriliyor";
+  }
+}
 
 function kartlariCiz(liste) {
   if (!kartAlani) {
@@ -9,11 +23,22 @@ function kartlariCiz(liste) {
   kartAlani.textContent = "";
 
   if (!liste || liste.length === 0) {
-    const bosP = document.createElement("p");
-    bosP.textContent = "Gösterilecek kavram yok.";
-    kartAlani.appendChild(bosP);
+    if (bosMesaj) {
+      bosMesaj.textContent = "Aramanıza uygun kavram yok.";
+      bosMesaj.hidden = false;
+    } else {
+      const bosP = document.createElement("p");
+      bosP.textContent = "Aramanıza uygun kavram yok.";
+      kartAlani.appendChild(bosP);
+    }
+    sayaciGuncelle(0);
     return;
   }
+
+  if (bosMesaj) {
+    bosMesaj.hidden = true;
+  }
+  sayaciGuncelle(liste.length);
 
   for (let i = 0; i < liste.length; i++) {
     const kavram = liste[i];
@@ -58,9 +83,29 @@ function kartlariCiz(liste) {
   }
 }
 
+function filtrele() {
+  const aranan = trKucult(aramaKutusu ? aramaKutusu.value.trim() : "");
+
+  if (!aranan) {
+    kartlariCiz(kavramlar);
+    return;
+  }
+
+  const eslesenler = kavramlar.filter((kavram) => {
+    const terim = trKucult(kavram.terim || kavram.kavram || "");
+    const tanim = trKucult(kavram.tanim || "");
+    return terim.includes(aranan) || tanim.includes(aranan);
+  });
+
+  kartlariCiz(eslesenler);
+}
+
 async function kavramlariYukle() {
   if (kartAlani) {
     kartAlani.textContent = "Kavramlar yükleniyor...";
+  }
+  if (bosMesaj) {
+    bosMesaj.hidden = true;
   }
 
   try {
@@ -78,13 +123,18 @@ async function kavramlariYukle() {
       kavramlar = [];
     }
 
-    kartlariCiz(kavramlar);
+    filtrele();
   } catch (hata) {
     console.log("Hata oluştu:", hata);
     if (kartAlani) {
       kartAlani.textContent = "Kavramlar yüklenemedi.";
     }
+    sayaciGuncelle(0);
   }
+}
+
+if (aramaKutusu) {
+  aramaKutusu.addEventListener("input", filtrele);
 }
 
 kavramlariYukle();
