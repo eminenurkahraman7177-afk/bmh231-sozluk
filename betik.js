@@ -2,8 +2,10 @@ const kartAlani = document.getElementById("kart-alani");
 const aramaKutusu = document.getElementById("arama-kutusu");
 const sonucSayaci = document.getElementById("sonuc-sayaci");
 const bosMesaj = document.getElementById("bos-mesaj");
+const haftaButonlari = document.querySelectorAll("[data-hafta]");
 
 let kavramlar = [];
+let seciliHafta = "tum";
 
 function trKucult(metin) {
   return String(metin || "").toLocaleLowerCase("tr");
@@ -12,6 +14,15 @@ function trKucult(metin) {
 function sayaciGuncelle(adet) {
   if (sonucSayaci) {
     sonucSayaci.textContent = adet + " kavram gösteriliyor";
+  }
+}
+
+function aktifButonuGuncelle() {
+  for (let i = 0; i < haftaButonlari.length; i++) {
+    const btn = haftaButonlari[i];
+    const aktifMi = btn.dataset.hafta === seciliHafta;
+    btn.classList.toggle("secili", aktifMi);
+    btn.setAttribute("aria-pressed", aktifMi ? "true" : "false");
   }
 }
 
@@ -86,12 +97,18 @@ function kartlariCiz(liste) {
 function filtrele() {
   const aranan = trKucult(aramaKutusu ? aramaKutusu.value.trim() : "");
 
-  if (!aranan) {
-    kartlariCiz(kavramlar);
-    return;
-  }
-
   const eslesenler = kavramlar.filter((kavram) => {
+    const haftaUygunMu =
+      seciliHafta === "tum" || String(kavram.hafta) === seciliHafta;
+
+    if (!haftaUygunMu) {
+      return false;
+    }
+
+    if (!aranan) {
+      return true;
+    }
+
     const terim = trKucult(kavram.terim || kavram.kavram || "");
     const tanim = trKucult(kavram.tanim || "");
     return terim.includes(aranan) || tanim.includes(aranan);
@@ -107,6 +124,7 @@ async function kavramlariYukle() {
   if (bosMesaj) {
     bosMesaj.hidden = true;
   }
+  aktifButonuGuncelle();
 
   try {
     const yanit = await fetch("kavramlar.json");
@@ -131,6 +149,14 @@ async function kavramlariYukle() {
     }
     sayaciGuncelle(0);
   }
+}
+
+for (let i = 0; i < haftaButonlari.length; i++) {
+  haftaButonlari[i].addEventListener("click", () => {
+    seciliHafta = haftaButonlari[i].dataset.hafta;
+    aktifButonuGuncelle();
+    filtrele();
+  });
 }
 
 if (aramaKutusu) {
