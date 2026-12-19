@@ -9,14 +9,19 @@
 </head>
   
 <body>
+  
   <header>
+    
     <h1>BMH231 Kavram Sözlüğü</h1>
     <p>Web programlama dersinde işlenen temel kavramların haftalık özeti.</p>
     <p>Emine Nur Kahraman</p>
 
     <div class="arac-cubugu">
-      <label for="arama">Kavram Ara:</label>
-      <input type="search" id="arama" name="arama" placeholder="Terim yazın...">
+      <label for="arama-kutusu">Kavram Ara:</label>
+      <input type="search" id="arama-kutusu" name="arama" placeholder="Terim yazın...">
+
+      <p id="sonuc-sayaci"></p>
+      <p id="bos-mesaj" hidden></p>
 
       <div class="haftalar">
         <button type="button" data-hafta="tum">Tümü</button>
@@ -32,7 +37,6 @@
         <button type="button" data-hafta="10">Hafta 10</button>
         <button type="button" data-hafta="11">Hafta 11</button>
       </div>
-      
     </div>
   </header>
 
@@ -44,10 +48,7 @@
     <p>BMH231 – 16008125036 – 2026</p>
   </footer>
 
-  <script src="betik.js" defer>
-    
-  </script>
-  
+  <script src="betik.js" defer></script>
 </body>
   
 </html>
