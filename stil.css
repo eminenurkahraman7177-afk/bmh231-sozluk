@@ -165,5 +165,7 @@ footer {
   outline: 2px solid currentColor;
   font-weight: 700;
 }
-  
+
+.gizli { display: none; }
+.ornek-ac-btn { margin-top: 8px; }
 }
