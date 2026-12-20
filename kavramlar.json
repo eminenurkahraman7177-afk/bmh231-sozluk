@@ -1,20 +1,8 @@
 {
   "ders": "BMH231 Web Programlama",
   "ogretim_uyesi": "Dr. Öğr. Üyesi Çağrı Arısoy",
-  "haftalar": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
+  "haftalar": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   "kavramlar": [
-    
     {
       "id": "01",
       "kavram": "IP Adresi ve Port",
@@ -223,92 +211,103 @@
       "ornek": "Şarj kablosunu çantanın en derin gözü yerine cebinde taşımak önbellekleme, musluğu tek seferde sonuna kadar açmamak rate limiting'dir."
     },
     {
-    "id": "24",
-    "terim": "Önbellek",
-    "ingilizce": "Cache",
-    "hafta": 10,
-    "tanim": "Sık kullanılan verilerin daha hızlı açılması için geçici olarak yakında saklanması.",
-    "ornek": "Her gün aynı kahveciden sipariş verince barista damak tadımı ezberliyor, bir dahaki sefere baştan sormadan hemen hazırlıyor."
-  },
-  {
-    "id": "25",
-    "terim": "Yerel Depolama",
-    "ingilizce": "Local Storage",
-    "hafta": 10,
-    "tanim": "Tarayıcıda küçük verilerin sayfa yenilense bile silinmeden saklanabilmesi.",
-    "ornek": "Yolda otobüs beklerken not defterine yarım bıraktığım alışveriş listesini yazıp telefonu kapatsam da akşam tekrar açınca aynı satırda duruyor."
-  },
-  {
-    "id": "26",
-    "terim": "Dağıtım",
-    "ingilizce": "Deployment",
-    "hafta": 11,
-    "tanim": "Hazırlanan bir çalışmanın başkalarının da erişebileceği canlı ortama alınması.",
-    "ornek": "Evde özenle paketleyip hazırladığımız kargoyu kargo şubesine teslim edince artık karşı tarafın eline ulaşma süreci başlamış oluyor."
-  },
+      "id": "24",
+      "kavram": "Önbellek",
+      "terim": "Önbellek",
+      "ingilizce": "Cache",
+      "hafta": 10,
+      "tanim": "Sık kullanılan verilerin daha hızlı açılması için geçici olarak yakında saklanması.",
+      "ornek": "Her gün aynı kahveciden sipariş verince barista damak tadımı ezberliyor, bir dahaki sefere baştan sormadan hemen hazırlıyor."
+    },
     {
-    "id": "27",
-    "terim": "Sürüm Kontrolü",
-    "ingilizce": "Version Control",
-    "hafta": 11,
-    "tanim": "Bir dosyada yapılan her değişikliği adım adım kayıt altına alıp gerektiğinde eski haline dönebilme düzeni.",
-    "ornek": "Yemek yaparken tuzu fazla kaçırınca baştan malzeme aramak yerine tarifin önceki adımına dönebilmek gibi, bozulan kısmı geri almayı kolaylaştırıyor."
-  },
-  {
-    "id": "28",
-    "terim": "JSON",
-    "ingilizce": "JavaScript Object Notation",
-    "hafta": 10,
-    "tanim": "Verileri anahtar ve değer ikilileri halinde düzenli ve okunabilir biçimde taşıyan metin formatı.",
-    "ornek": "Marketten alınacak şeyleri rastgele kağıda karalamak yerine reyon adına göre alt alta listeleyince alışverişte aradığını daha çabuk buluyorsun."
-  },
-  {
-    "id": "29",
-    "terim": "API",
-    "ingilizce": "Application Programming Interface",
-    "hafta": 10,
-    "tanim": "İki farklı yazılımın birbirine istek gönderip belirlenen kurallar üzerinden veri alışverişi yapmasını sağlayan arayüz.",
-    "ornek": "Restoranda mutfağa kendin girmeden garsona sipariş verip yemeğin masana gelmesi gibi, iki tarafın kurallı bir aracıyla işini halletmesini sağlıyor."
-  },
-  {
-    "id": "30",
-    "terim": "Duyarlı Izgara",
-    "ingilizce": "Responsive Grid",
-    "hafta": 11,
-    "tanim": "Ekran genişliğine göre sütun ve kart yerleşimini otomatik ayarlayan düzen yapısı.",
-    "ornek": "Masada yan yana duran dört defteri dar bir rafa koyarken tek sıra halinde üst üste dizmek gibi, alana göre yerleşimi sıkıştırmadan uyarlıyor."
-  },
-  {
-    "id": "31",
-    "terim": "Doğrulama",
-    "ingilizce": "Validation",
-    "hafta": 10,
-    "tanim": "Girilen bilginin beklenen biçim ve kurallara uygun olup olmadığının işlem yapılmadan önce kontrol edilmesi.",
-    "ornek": "Evden çıkmadan önce kapının kilidini çekip kolunu tekrar yoklamak gibi, eksik veya yanlış bir şey varsa daha baştan fark etmeni sağlıyor."
-  },
-  {
-    "id": "32",
-    "terim": "Fetch API",
-    "ingilizce": "Fetch API",
-    "hafta": 12,
-    "tanim": "Sayfayı baştan aşağı yenilemeden arka plandan veri isteme yolu; tıpkı derste arkadaşına 'şu notun fotoğrafını atar mısın' demek gibi.",
-    "ornek": "mandal kutusu internetse, fetch o kutudan tek bir mandalı çekip masaya getiren el gibi."
-  },
-  {
-    "id": "33",
-    "terim": "JSON (JavaScript Object Notation)",
-    "ingilizce": "JSON (JavaScript Object Notation)",
-    "hafta": 12,
-    "tanim": "Verileri karışmadan etiketli kutular halinde taşıma biçimi; mutfaktaki kavanozların üstüne tuz, şeker yazmak gibi.",
-    "ornek": "çamaşırları yıkadıktan sonra mandallara renklerine göre ayırıp asmak gibi, sistemler de veriyi anahtar-değer diye ayırıp okuyor."
-  },
-  {
-    "id": "34",
-    "terim": "Asenkron Programlama (async / await)",
-    "ingilizce": "Asynchronous Programming (async / await)",
-    "hafta": 12
-    "tanim": "Uzun süren işi beklerken diğer işleri durdurmama mantığı; çay demlenirken masayı silmek gibi.",
-    "ornek": "makinedeki çamaşır bitene kadar evde oturup beklemek yerine başka işleri halletmek, bitince de gidip toplamak."
-  }
+      "id": "25",
+      "kavram": "Yerel Depolama",
+      "terim": "Yerel Depolama",
+      "ingilizce": "Local Storage",
+      "hafta": 10,
+      "tanim": "Tarayıcıda küçük verilerin sayfa yenilense bile silinmeden saklanabilmesi.",
+      "ornek": "Yolda otobüs beklerken not defterine yarım bıraktığım alışveriş listesini yazıp telefonu kapatsam da akşam tekrar açınca aynı satırda duruyor."
+    },
+    {
+      "id": "26",
+      "kavram": "Dağıtım",
+      "terim": "Dağıtım",
+      "ingilizce": "Deployment",
+      "hafta": 11,
+      "tanim": "Hazırlanan bir çalışmanın başkalarının da erişebileceği canlı ortama alınması.",
+      "ornek": "Evde özenle paketleyip hazırladığımız kargoyu kargo şubesine teslim edince artık karşı tarafın eline ulaşma süreci başlamış oluyor."
+    },
+    {
+      "id": "27",
+      "kavram": "Sürüm Kontrolü",
+      "terim": "Sürüm Kontrolü",
+      "ingilizce": "Version Control",
+      "hafta": 11,
+      "tanim": "Bir dosyada yapılan her değişikliği adım adım kayıt altına alıp gerektiğinde eski haline dönebilme düzeni.",
+      "ornek": "Yemek yaparken tuzu fazla kaçırınca baştan malzeme aramak yerine tarifin önceki adımına dönebilmek gibi, bozulan kısmı geri almayı kolaylaştırıyor."
+    },
+    {
+      "id": "28",
+      "kavram": "JSON",
+      "terim": "JSON",
+      "ingilizce": "JavaScript Object Notation",
+      "hafta": 10,
+      "tanim": "Verileri anahtar ve değer ikilileri halinde düzenli ve okunabilir biçimde taşıyan metin formatı.",
+      "ornek": "Marketten alınacak şeyleri rastgele kağıda karalamak yerine reyon adına göre alt alta listeleyince alışverişte aradığını daha çabuk buluyorsun."
+    },
+    {
+      "id": "29",
+      "kavram": "API",
+      "terim": "API",
+      "ingilizce": "Application Programming Interface",
+      "hafta": 10,
+      "tanim": "İki farklı yazılımın birbirine istek gönderip belirlenen kurallar üzerinden veri alışverişi yapmasını sağlayan arayüz.",
+      "ornek": "Restoranda mutfağa kendin girmeden garsona sipariş verip yemeğin masana gelmesi gibi, iki tarafın kurallı bir aracıyla işini halletmesini sağlıyor."
+    },
+    {
+      "id": "30",
+      "kavram": "Duyarlı Izgara",
+      "terim": "Duyarlı Izgara",
+      "ingilizce": "Responsive Grid",
+      "hafta": 11,
+      "tanim": "Ekran genişliğine göre sütun ve kart yerleşimini otomatik ayarlayan düzen yapısı.",
+      "ornek": "Masada yan yana duran dört defteri dar bir rafa koyarken tek sıra halinde üst üste dizmek gibi, alana göre yerleşimi sıkıştırmadan uyarlıyor."
+    },
+    {
+      "id": "31",
+      "kavram": "Doğrulama",
+      "terim": "Doğrulama",
+      "ingilizce": "Validation",
+      "hafta": 10,
+      "tanim": "Girilen bilginin beklenen biçim ve kurallara uygun olup olmadığının işlem yapılmadan önce kontrol edilmesi.",
+      "ornek": "Evden çıkmadan önce kapının kilidini çekip kolunu tekrar yoklamak gibi, eksik veya yanlış bir şey varsa daha baştan fark etmeni sağlıyor."
+    },
+    {
+      "id": "32",
+      "kavram": "Fetch API",
+      "terim": "Fetch API",
+      "ingilizce": "Fetch API",
+      "hafta": 12,
+      "tanim": "Sayfayı yenilemeden dışarıdan veri çekme yolu.",
+      "ornek": "Mandal kutusu internetteki kaynak gibiyse, fetch kutudan tek bir mandalı çekip masaya bırakıyor."
+    },
+    {
+      "id": "33",
+      "kavram": "JSON Dosyası ile Veri Okuma",
+      "terim": "JSON Dosyası ile Veri Okuma",
+      "ingilizce": "Reading Data with JSON",
+      "hafta": 12,
+      "tanim": "Dışarıdaki metin listesini kodun anlayacağı nesnelere çevirme.",
+      "ornek": "Çamaşırları yıkadıktan sonra mandallara renklerine göre ayırıp asmak gibi, veriyi de sıraya koyup okuyoruz."
+    },
+    {
+      "id": "34",
+      "kavram": "Asenkron Programlama (async / await)",
+      "terim": "Asenkron Programlama (async / await)",
+      "ingilizce": "Asynchronous Programming (async / await)",
+      "hafta": 12,
+      "tanim": "Uzun iş biterken ekranı dondurmadan devam etme.",
+      "ornek": "Makinedeki çamaşır bitene kadar başında beklemek yerine odaları toparlayıp sonra asmak."
+    }
   ]
 }
