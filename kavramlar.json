@@ -13,7 +13,6 @@
     11,
     12
   ],
-  
   "kavramlar": [
     
     {
@@ -25,7 +24,6 @@
       "tanim": "IP adresi cihazın ağdaki adresidir; port ise o cihazda belirli bir hizmete açılan kapıdır.",
       "ornek": "Evdeki priz IP adresi gibiyse, üçlü prizdeki farklı yuvalar farklı cihazların girdiği portlardır."
     },
-    
     {
       "id": "02",
       "kavram": "DNS",
@@ -35,7 +33,6 @@
       "tanim": "Sayısal IP adresleri yerine akılda kalıcı alan adlarını eşleştirip doğru adrese yönlendiren sistemdir.",
       "ornek": "Rehberde telefon numarasını ezberlemek yerine kişinin adını yazıp aramak gibidir."
     },
-    
     {
       "id": "03",
       "kavram": "HTTP ve Durumsuzluk",
@@ -45,7 +42,6 @@
       "tanim": "HTTP istek-yanıt iletişim kuralıdır; durumsuzluk ise her isteğin geçmişten bağımsız ele alınmasıdır.",
       "ornek": "Çamaşırhanede her seferinde kime ait olduğunu hatırlamayan makineye fiş veya jeton göstermektir."
     },
-    
     {
       "id": "04",
       "kavram": "HTTPS ve TLS",
@@ -55,7 +51,6 @@
       "tanim": "İletişimi şifreleyerek araya girenlerin okumasını veya değiştirmesini önleyen ve sunucuyu doğrulayan yapıdır.",
       "ornek": "Notu açık kağıt yerine kilitli veya mühürlü zarfla göndermektir."
     },
-    
     {
       "id": "05",
       "kavram": "Versiyon Kontrolü ve Git",
@@ -65,7 +60,6 @@
       "tanim": "Değişiklik geçmişini kaydedip geri dönmeyi ve çakışmadan birlikte çalışmayı sağlayan sistemdir.",
       "ornek": "Yemek yaparken ana tarifi bozmadan ayrı bir kağıtta baharat denemesi yapmak gibidir."
     },
-    
     {
       "id": "06",
       "kavram": "Paket Yöneticisi ve package.json",
@@ -75,7 +69,6 @@
       "tanim": "Hazır kod paketlerini kuran araçtır; package.json ise bağımlılıkları ve komutları tutan dosyadır.",
       "ornek": "Dolap kurarken vida ve menteşeleri tek tek dökmek yerine hazır hırdavat seti ve parça listesi kullanmaktır."
     },
-    
     {
       "id": "07",
       "kavram": "Semantik HTML ve Erişilebilirlik",
@@ -85,7 +78,6 @@
       "tanim": "Anlamlı HTML etiketleri kullanmak ve sayfayı herkesin kolayca kullanabilmesini sağlamaktır.",
       "ornek": "Mutfakta tuz, şeker ve un kavanozlarının üzerine ne olduğu yazar etiket yapıştırmaktır."
     },
-    
     {
       "id": "08",
       "kavram": "Kutu Modeli ve box-sizing",
@@ -95,7 +87,6 @@
       "tanim": "Ögenin iç boşluk, kenarlık ve dış boşluk düzenidir; border-box toplam genişliği sabit tutar.",
       "ornek": "Kargo kutusunun içindeki köpük iç boşluk, karton kalınlığı kenarlık, dışındaki mesafe dış boşluktur."
     },
-    
     {
       "id": "09",
       "kavram": "Flexbox ve Grid",
@@ -105,7 +96,6 @@
       "tanim": "Flexbox tek eksende hizalama yapar; Grid ise satır ve sütundan oluşan iki boyutlu yerleşim kurar.",
       "ornek": "Kitapları tek rafta sıraya dizmek Flexbox, ayakkabılığı göz göz bölmek Grid'dir."
     },
-    
     {
       "id": "10",
       "kavram": "DOM",
@@ -115,7 +105,6 @@
       "tanim": "Tarayıcının HTML'den oluşturduğu ve JavaScript ile değiştirilebilen canlı belge yapısıdır.",
       "ornek": "Kumandadaki tuşa basınca ekrandaki kanal veya ses göstergesinin anında değişmesidir."
     },
-    
     {
       "id": "11",
       "kavram": "Olay Dinleyicileri ve Delegasyon",
@@ -125,7 +114,6 @@
       "tanim": "Tıklama ya da tuş basımı gibi hareketleri yakalamak ve alt ögeleri tek bir ana kutu üzerinden kontrol etmektir.",
       "ornek": "Odadaki her lambaya ayrı düğme koymak yerine girişteki tek anahtardan hepsini yönetmek gibidir."
     },
-    
     {
       "id": "12",
       "kavram": "Asenkron Programlama, Olay Döngüsü ve Promise",
@@ -135,7 +123,6 @@
       "tanim": "Uzun süren işler beklenirken arayüzü kilitlemeyen yapı ve sonucu bildirilecek işi temsil eden nesnedir.",
       "ornek": "Fırında kek pişerken mutfakta dikilmek yerine zamanlayıcı kurup başka işle ilgilenmektir."
     },
-    
     {
       "id": "13",
       "kavram": "JSON ve REST",
@@ -145,7 +132,6 @@
       "tanim": "JSON ortak veri taşıma biçimi, REST ise kaynaklar üzerinden düzenli istek atma yaklaşımıdır.",
       "ornek": "Marketten sipariş verirken herkesin anladığı ortak liste formatını kullanmak gibidir."
     },
-    
     {
       "id": "14",
       "kavram": "HTTP Metotları ve Durum Kodları",
@@ -155,7 +141,6 @@
       "tanim": "Veri isteme veya silme gibi niyeti metotlar söyler, 200 ya da 404 gibi sayılar da sonucun ne olduğunu bildirir.",
       "ornek": "Kargocuya paketi bırakacağını söylemek metot, kapıda kimseyi bulamayıp not bırakması durum kodudur."
     },
-    
     {
       "id": "15",
       "kavram": "Frontend Framework, Bileşen, Props ve Durum",
@@ -165,7 +150,6 @@
       "tanim": "Veri değiştikçe arayüzü güncelleyen yapı; bileşen parça, props dış girdi, durum ise kendi verisidir.",
       "ornek": "Şarj yüzdesi düştükçe pil simgesinin ve uyarının kendi kendine değişmesidir."
     },
-    
     {
       "id": "16",
       "kavram": "SPA ve İstemci Yönlendirme",
@@ -175,7 +159,6 @@
       "tanim": "Sayfayı baştan yüklemeden sadece değişen orta kısmı yenileyerek ekranlar arasında geçiş yapma yöntemidir.",
       "ornek": "Defterin kapağını kapatıp yeni defter açmak yerine sadece bir sonraki sayfayı çevirmek gibidir."
     },
-    
     {
       "id": "17",
       "kavram": "SSR ve SSG",
@@ -185,7 +168,6 @@
       "tanim": "SSR sayfayı her gelen istekte sunucuda o an hazırlar, SSG ise site yayına girmeden önceden üretip bekletir.",
       "ornek": "Çay istediğinde demliği yeni demlemek SSR, termosun içindeki hazır çayı bardağa doldurmak SSG gibidir."
     },
-    
     {
       "id": "18",
       "kavram": "Meta-Framework ve Hydration",
@@ -195,7 +177,6 @@
       "tanim": "Sayfa yapısını ve yönlendirmeyi hazır sunan çatı meta-framework, gelen durgun HTML'e tıklama özelliği kazandırmak hydration'dır.",
       "ornek": "Kuru süngeri suyla ıslatıp yumuşak ve işlevsel hale getirmek hydration gibidir."
     },
-    
     {
       "id": "19",
       "kavram": "CSR ve ISR",
@@ -205,7 +186,6 @@
       "tanim": "CSR sayfayı kullanıcının tarayıcısında çizer, ISR ise hazır duran sayfaları belli aralıklarla arka planda tazeler.",
       "ornek": "Buzdolabındaki sütü bitmeden belli aralıklarla yenileyip her açtığında taze bulmak ISR gibidir."
     },
-    
     {
       "id": "20",
       "kavram": "Backend, API ve Middleware",
@@ -215,7 +195,6 @@
       "tanim": "Arka plandaki işleri backend yürütür, dışarıyla iletişimi API kurar, arada yetki ve veri kontrolünü middleware yapar.",
       "ornek": "Kargo poşetini açmadan önce tartıp hasarlı mı diye bakan görevli middleware gibidir."
     },
-    
     {
       "id": "21",
       "kavram": "Veritabanı, ORM ve Kimlik Doğrulama",
@@ -225,7 +204,6 @@
       "tanim": "Bilgileri kalıcı tutan yer veritabanı, tabloları kod gibi yöneten araç ORM, girenin kim olduğunu kontrol eden yapı kimlik doğrulamadır.",
       "ornek": "Bavulun kilidini açıp içindekini görmek kimlik doğrulama, eşyaları çekmecelere dizmek veritabanıdır."
     },
-    
     {
       "id": "22",
       "kavram": "CORS ve Çevre Değişkenleri",
@@ -235,7 +213,6 @@
       "tanim": "CORS farklı adreslerden gelen isteklere izin verilip verilmeyeceğini belirler, çevre değişkenleri ise şifreleri koddan gizler.",
       "ornek": "İlaç kutusunu çocukların ulaşamayacağı yüksek rafa kaldırmak çevre değişkeni kullanmaktır."
     },
-    
     {
       "id": "23",
       "kavram": "Önbellekleme ve Rate Limiting",
@@ -245,7 +222,6 @@
       "tanim": "Sık bakılan veriyi hızlı gelsin diye yakın yerde tutmak önbellekleme, aynı yerden gelen aşırı isteği sınırlamak rate limiting'dir.",
       "ornek": "Şarj kablosunu çantanın en derin gözü yerine cebinde taşımak önbellekleme, musluğu tek seferde sonuna kadar açmamak rate limiting'dir."
     },
-    
     {
     "id": "24",
     "terim": "Önbellek",
@@ -254,7 +230,6 @@
     "tanim": "Sık kullanılan verilerin daha hızlı açılması için geçici olarak yakında saklanması.",
     "ornek": "Her gün aynı kahveciden sipariş verince barista damak tadımı ezberliyor, bir dahaki sefere baştan sormadan hemen hazırlıyor."
   },
-    
   {
     "id": "25",
     "terim": "Yerel Depolama",
@@ -263,7 +238,6 @@
     "tanim": "Tarayıcıda küçük verilerin sayfa yenilense bile silinmeden saklanabilmesi.",
     "ornek": "Yolda otobüs beklerken not defterine yarım bıraktığım alışveriş listesini yazıp telefonu kapatsam da akşam tekrar açınca aynı satırda duruyor."
   },
-    
   {
     "id": "26",
     "terim": "Dağıtım",
@@ -272,7 +246,6 @@
     "tanim": "Hazırlanan bir çalışmanın başkalarının da erişebileceği canlı ortama alınması.",
     "ornek": "Evde özenle paketleyip hazırladığımız kargoyu kargo şubesine teslim edince artık karşı tarafın eline ulaşma süreci başlamış oluyor."
   },
-    
     {
     "id": "27",
     "terim": "Sürüm Kontrolü",
@@ -281,7 +254,6 @@
     "tanim": "Bir dosyada yapılan her değişikliği adım adım kayıt altına alıp gerektiğinde eski haline dönebilme düzeni.",
     "ornek": "Yemek yaparken tuzu fazla kaçırınca baştan malzeme aramak yerine tarifin önceki adımına dönebilmek gibi, bozulan kısmı geri almayı kolaylaştırıyor."
   },
-    
   {
     "id": "28",
     "terim": "JSON",
@@ -290,7 +262,6 @@
     "tanim": "Verileri anahtar ve değer ikilileri halinde düzenli ve okunabilir biçimde taşıyan metin formatı.",
     "ornek": "Marketten alınacak şeyleri rastgele kağıda karalamak yerine reyon adına göre alt alta listeleyince alışverişte aradığını daha çabuk buluyorsun."
   },
-    
   {
     "id": "29",
     "terim": "API",
@@ -299,7 +270,6 @@
     "tanim": "İki farklı yazılımın birbirine istek gönderip belirlenen kurallar üzerinden veri alışverişi yapmasını sağlayan arayüz.",
     "ornek": "Restoranda mutfağa kendin girmeden garsona sipariş verip yemeğin masana gelmesi gibi, iki tarafın kurallı bir aracıyla işini halletmesini sağlıyor."
   },
-    
   {
     "id": "30",
     "terim": "Duyarlı Izgara",
@@ -308,7 +278,6 @@
     "tanim": "Ekran genişliğine göre sütun ve kart yerleşimini otomatik ayarlayan düzen yapısı.",
     "ornek": "Masada yan yana duran dört defteri dar bir rafa koyarken tek sıra halinde üst üste dizmek gibi, alana göre yerleşimi sıkıştırmadan uyarlıyor."
   },
-    
   {
     "id": "31",
     "terim": "Doğrulama",
@@ -317,8 +286,7 @@
     "tanim": "Girilen bilginin beklenen biçim ve kurallara uygun olup olmadığının işlem yapılmadan önce kontrol edilmesi.",
     "ornek": "Evden çıkmadan önce kapının kilidini çekip kolunu tekrar yoklamak gibi, eksik veya yanlış bir şey varsa daha baştan fark etmeni sağlıyor."
   },
-    
-    {
+  {
     "id": "32",
     "terim": "Fetch API",
     "ingilizce": "Fetch API",
@@ -326,7 +294,6 @@
     "tanim": "Sayfayı baştan aşağı yenilemeden arka plandan veri isteme yolu; tıpkı derste arkadaşına 'şu notun fotoğrafını atar mısın' demek gibi.",
     "ornek": "mandal kutusu internetse, fetch o kutudan tek bir mandalı çekip masaya getiren el gibi."
   },
-    
   {
     "id": "33",
     "terim": "JSON (JavaScript Object Notation)",
@@ -335,7 +302,6 @@
     "tanim": "Verileri karışmadan etiketli kutular halinde taşıma biçimi; mutfaktaki kavanozların üstüne tuz, şeker yazmak gibi.",
     "ornek": "çamaşırları yıkadıktan sonra mandallara renklerine göre ayırıp asmak gibi, sistemler de veriyi anahtar-değer diye ayırıp okuyor."
   },
-    
   {
     "id": "34",
     "terim": "Asenkron Programlama (async / await)",
@@ -344,7 +310,5 @@
     "tanim": "Uzun süren işi beklerken diğer işleri durdurmama mantığı; çay demlenirken masayı silmek gibi.",
     "ornek": "makinedeki çamaşır bitene kadar evde oturup beklemek yerine başka işleri halletmek, bitince de gidip toplamak."
   }
-    
   ]
-  
 }
